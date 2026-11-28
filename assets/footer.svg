@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110">
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#0B1220"/><stop offset=".5" stop-color="#172554"/><stop offset="1" stop-color="#0B1220"/></linearGradient><linearGradient id="s"><stop stop-color="#22D3EE"/><stop offset="1" stop-color="#A78BFA"/></linearGradient></defs>
+<rect width="1200" height="110" rx="14" fill="url(#b)"/>
+<path d="M0 80Q150 20 300 75T600 65T900 75T1200 40" fill="none" stroke="url(#s)" stroke-width="2" opacity=".75"/>
+<path d="M0 90Q150 30 300 85T600 75T900 85T1200 50" fill="none" stroke="#64748B" stroke-width="1" opacity=".35"/>
+<g font-family="monospace" text-anchor="middle"><text x="600" y="43" fill="#E2E8F0" font-size="15" letter-spacing="5">END OF TRANSMISSION</text><text x="600" y="64" fill="#67E8F9" font-size="10" letter-spacing="3">KEEP BUILDING / KEEP EXPLORING</text></g>
+</svg>
